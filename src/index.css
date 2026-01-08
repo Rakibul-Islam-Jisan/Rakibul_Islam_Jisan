@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+html{
+  scroll-behavior: smooth;
+}
+body{
+  background-color: #0f1418;
+  color: #f0f2f5;
+}
+
+.glass{
+  background-color: color-mix(in srgb,#1a2329 50%, transparent);
+  backdrop-filter: blur(16px);
+  border: 1px solid color-mix(in srgb, #242b32 50%, transparent);
+}
+
+.glow{
+  box-shadow: 0 0 20px
+  color-mix(in srgb, #20b2a6 20%, transparent),
+  inset 0 0 20px color-mix(in srgb, #20b2a6 5%,transparent);
+}
+
+
+@keyframes slow-drift{
+  0%,
+  100%{
+    transform: translate(0,0);
+  }
+  25%{
+    transform: translate(20px, -30px);
+  }
+  50%{
+    transform: translate(-15px, -20px);
+  }
+  75%{
+    transform: translate(30px, 10px);
+  }
+}
+
+.animate-fade-in{
+  animation: fade-in 0.8s ease-out both;
+}
